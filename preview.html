@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Surface preview</title>
+<style>
+  html,body{margin:0;background:#0A0C10;color:#8FA6BF;
+    font:11px/1.4 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+  .wrap{display:flex;gap:26px;align-items:flex-start;justify-content:center;
+    padding:20px;flex-wrap:wrap}
+  .col{display:flex;flex-direction:column;gap:9px;align-items:center}
+  .frame{position:relative;overflow:hidden;background:#000;border-radius:18px;
+    outline:1px solid #1B232E}
+  .frame.l{width:640px;height:288px}
+  .frame.l iframe{width:914px;height:412px;transform:scale(.7);transform-origin:0 0}
+  .frame.p{width:181px;height:402px}
+  .frame.p iframe{width:412px;height:914px;transform:scale(.44);transform-origin:0 0}
+  iframe{border:0;display:block;background:#000}
+  .cap{font-size:10px;color:#5E7489}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="col">
+    <div class="frame l"><iframe src="app/src/main/assets/index.html"></iframe></div>
+    <div class="cap">landscape &middot; 914 &times; 412 dp</div>
+  </div>
+  <div class="col">
+    <div class="frame p"><iframe src="app/src/main/assets/index.html"></iframe></div>
+    <div class="cap">portrait &middot; 412 &times; 914</div>
+  </div>
+</div>
+</body>
+</html>
